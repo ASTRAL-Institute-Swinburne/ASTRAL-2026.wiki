@@ -101,6 +101,8 @@ Gaia data is used by:
 
 The data is **publicly available**, meaning anyone can explore real space data.# Gaia DR3 Data
 
+# Gaia Data Release 3 (DR3)
+
 ## Accessing data
 Download the CSV files within the Gaia folder to access a small sample of the Gaia Data. For the full dataset, please see [this link](https://gea.esac.esa.int/archive/). Below are a list of parameters that are provided for each star in the dataset, along with what they mean.
 
