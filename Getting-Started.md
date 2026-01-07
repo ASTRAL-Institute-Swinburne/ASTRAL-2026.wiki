@@ -1,4 +1,4 @@
-# Getting Started
+# Overview
 
 Welcome to the **ASTRAL 2026 Wiki**, a shared knowledge base for students, mentors, and educators.
 
@@ -24,9 +24,9 @@ The sidebar on the right hand side serves as the menu to go to any of the sectio
 
 Over time, many more pages will be added based on the topics that will be covered in the ASTRAL 2026 summer program.
 
-## How to Use This Wiki
+# How to Use This Wiki
 
-### 1. Use Pages as References
+## 1. Use Pages as References
 
 When working on your project:
 
@@ -36,7 +36,7 @@ When working on your project:
 
 This wiki is not meant to be read like a textbook.
 
-### 2. Learn by Doing
+## 2. Learn by Doing
 
 ASTRAL encourages you to learn by doing. The wiki supports this by:
 
@@ -54,6 +54,6 @@ If you feel that there is a concept that is not explained, feel free to ask one 
 
 For mentors, feel free to add/modify content based on what is present in the Issues tab. You're also encouraged to add content relevant to the ASTRAL 2026 program to this wiki, which can serve as a way to understand certain concepts in astronomy that students are new to.
 
-## Final Note
+# Final Note
 
 ASTRAL is about **exploration, learning, and discovery**. This wiki exists to support you as you work on real astronomy projects — just like scientists do.
