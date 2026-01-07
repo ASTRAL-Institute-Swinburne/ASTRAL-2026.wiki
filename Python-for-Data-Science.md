@@ -11,8 +11,6 @@ By the end of this guide, you will be able to:
 * Perform simple calculations
 * Create clear and informative plots
 
----
-
 # 1. Installing the Libraries
 
 If you are using Anaconda, these libraries are already installed. Otherwise, install them using:
@@ -86,8 +84,6 @@ subset = df[["Time", "Temperature"]]
 ```python
 first_row = df.iloc[0]
 ```
-
----
 
 # 6. Basic Data Processing
 
@@ -222,8 +218,6 @@ plt.scatter(x,y) # This is plotted in the first cell
 4. Perform calculations (NumPy)
 5. Plot results (Matplotlib)
 6. Save or present results
-
----
 
 # 13. Common Errors and Tips
 
