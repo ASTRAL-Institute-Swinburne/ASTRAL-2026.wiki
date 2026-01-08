@@ -1,3 +1,5 @@
+# Overview
+
 This guide introduces three of the most important libraries used for data analysis and visualisation:
 
 * **NumPy** – working with numbers and arrays
@@ -19,7 +21,7 @@ If you are using Anaconda, these libraries are already installed. Otherwise, ins
 pip install numpy pandas matplotlib
 ```
 
-## 2. Importing the Libraries
+# 2. Importing the Libraries
 
 In almost all projects, these libraries are imported using standard names:
 
@@ -31,7 +33,7 @@ import matplotlib.pyplot as plt
 
 This makes code easier to read and is standard practice.
 
-## 3. What Is a CSV File?
+# 3. What Is a CSV File?
 
 A **CSV (Comma-Separated Values)** file is a text file that stores data in rows and columns.
 
@@ -47,7 +49,8 @@ Time,Temperature
 
 Each column has a **header**, and each row contains data values.
 
-## 4. Opening a CSV File with Pandas
+# Pandas
+## Opening a CSV File with Pandas
 
 `pandas` uses a data structure called a **DataFrame**, which looks like a table.
 
@@ -55,7 +58,7 @@ Each column has a **header**, and each row contains data values.
 df = pd.read_csv("data.csv")
 ```
 
-### Viewing the Data
+## Viewing the Data
 
 ```python
 df.head()      # First 5 rows
@@ -64,28 +67,26 @@ df.info()      # Data types and size
 df.describe()  # Summary statistics
 ```
 
-
-# 5. Accessing Columns and Rows
-
-## Access a Column
+## Accessing Columns and Rows
+### Access a Column
 
 ```python
 temperature = df["Temperature"]
 ```
 
-## Access Multiple Columns
+### Access Multiple Columns
 
 ```python
 subset = df[["Time", "Temperature"]]
 ```
 
-## Access a Row by Index
+### Access a Row by Index
 
 ```python
 first_row = df.iloc[0]
 ```
 
-# 6. Basic Data Processing
+## Basic Data Processing
 
 ## Checking for Missing Data
 
@@ -100,23 +101,23 @@ df_clean = df.dropna()
 df_clean = df.dropna(subset=['column_name']) # Removes rows only if data from a particular column is missing
 ```
 
-### Creating a New Column
+## Creating a New Column
 
 ```python
 df["Temp_K"] = df["Temperature"] + 273.15
 ```
 
-## 7. Introduction to NumPy
+# NumPy
 
 NumPy is used for **fast numerical calculations**.
 
-### Converting a Column to a NumPy Array
+## Converting a Column to a NumPy Array
 
 ```python
 temp_array = df["Temperature"].to_numpy()
 ```
 
-### Common NumPy Operations
+## Common NumPy Operations
 
 ```python
 np.mean(temp_array) # Get the average
@@ -147,7 +148,7 @@ data_filtered = data[mask] # This is how you apply a mask
 
 You can apply a mask on a `numpy` array or a `pandas` DataFrame.
 
-# 8. Creating Your First Plot with Matplotlib
+# Matplotlib
 
 ## Simple Line Plot
 
@@ -159,9 +160,9 @@ plt.title("Temperature vs Time")
 plt.show()
 ```
 
-# 9. Common Plot Types
+## Common Plot Types
 
-## Scatter Plot
+### Scatter Plot
 
 ```python
 plt.scatter(df["Time"], df["Temperature"])
@@ -170,7 +171,7 @@ plt.ylabel("Temperature")
 plt.show()
 ```
 
-## Histogram
+### Histogram
 
 ```python
 plt.hist(df["Temperature"], bins=10)
@@ -179,7 +180,7 @@ plt.ylabel("Frequency")
 plt.show()
 ```
 
-# 10. Improving Plot Quality
+## Improving Plot Quality
 
 Good plots should be **clear and readable**.
 
@@ -191,7 +192,7 @@ plt.tight_layout() # Reduce the padding around the plot
 plt.show()
 ```
 
-# 11. Saving Plots to a File
+## Saving Plots to a File
 
 ```python
 plt.plot(df["Time"], df["Temperature"])
@@ -199,7 +200,7 @@ plt.savefig("temperature_plot.png", dpi=300)
 plt.close()
 ```
 
-# Creating subplots
+## Creating subplots
 
 ```python
 
@@ -210,7 +211,7 @@ plt.scatter(x,y) # This is plotted in the first cell
 
 ```
 
-# 12. Typical Beginner Workflow
+# Typical Beginner Workflow
 
 1. Import libraries
 2. Load CSV data with Pandas
@@ -219,13 +220,13 @@ plt.scatter(x,y) # This is plotted in the first cell
 5. Plot results (Matplotlib)
 6. Save or present results
 
-# 13. Common Errors and Tips
+# Common Errors and Tips
 
 * **File not found error**: Check the file path
 * **KeyError**: Column name may be misspelled
 * **Nothing appears on plot**: Did you call `plt.show()`?
 
-# 14. Where to Go Next
+# Where to Go Next
 
 Once you are comfortable with the basics, explore:
 
