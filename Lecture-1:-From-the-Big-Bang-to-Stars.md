@@ -36,7 +36,7 @@ There is persuasive evidence that the Universe was created in **the Big Bang**, 
 
 These steps are illustrated schematically in Figure 1.1.
 
-![Figure 1.1](bigbang1_small.gif)
+![Figure 1.1](https://github.com/ASTRAL-Institute-Swinburne/ASTRAL-2026/blob/main/wiki/bigbang1_small.gif)
 
 *Figure 1.1: Schematic illustration of the steps leading from the Big Bang to the present-day Universe. Light from the first stars re-illuminated the Universe some 1–5 Gyr after the Big Bang. Source: Encyclopedia of Applied Physics, Vol. 23.*
 
@@ -51,7 +51,7 @@ At this time:
 
 The matter distribution was almost uniform, but with very slight over- and under-densities. These were first observed by the **[COBE satellite](http://www.gsfc.nasa.gov/astro/cobe/)** (launched in 1989), at a level of only a few parts in 100,000.
 
-![Figure 1.2](3worlds_small.gif)
+![Figure 1.2](https://github.com/ASTRAL-Institute-Swinburne/ASTRAL-2026/blob/main/wiki/3worlds_small.gif)
 
 *Figure 1.2: Full-sky map of the cosmic microwave background showing tiny temperature variations that trace density fluctuations in the early Universe.*
 
@@ -69,23 +69,23 @@ A simple formation picture:
 
 ### The Hubble Deep Field
 
-![Figure 1.3](HDFWF3.gif)
+![Figure 1.3](https://github.com/ASTRAL-Institute-Swinburne/ASTRAL-2026/blob/main/wiki/HDFWF3.gif)
 
 *Figure 1.3: The Hubble Deep Field contains thousands of galaxies, some whose light has taken over 10 billion years to reach us.*
 
 Some galaxies in this field have redshifts indicating the light has traveled **12–15 billion years**.
 
-![Figure 1.4](HDFhiZc.gif)
+![Figure 1.4](https://github.com/ASTRAL-Institute-Swinburne/ASTRAL-2026/blob/main/wiki/HDFhiZc.gif)
 
 *Figure 1.4: One of the most distant known galaxies. Such objects provide clues to early galaxy formation and the minimum age of the Universe.*
 
 ### Galaxy Evolution
 
-![Figure 1.5](GalaxEvA.gif)
+![Figure 1.5](https://github.com/ASTRAL-Institute-Swinburne/ASTRAL-2026/blob/main/wiki/GalaxEvA.gif)
 
 *Figure 1.5: Very distant galaxies in early formation stages, showing irregular structures.*
 
-![Figure 1.6](GalaxEvC.gif)
+![Figure 1.6](https://github.com/ASTRAL-Institute-Swinburne/ASTRAL-2026/blob/main/wiki/GalaxEvC.gif)
 
 *Figure 1.6: Galaxy evolution over the last 12 billion years. Early galaxies are irregular; modern galaxies are mostly spiral or elliptical.*
 
@@ -99,31 +99,31 @@ Despite decades of study, the detailed fragmentation and collapse process remain
 
 High-resolution images from Hubble reveal the complexity of star-forming regions.
 
-![Figure 1.7](M16WF2.gif)
+![Figure 1.7](https://github.com/ASTRAL-Institute-Swinburne/ASTRAL-2026/blob/main/wiki/M16WF2.gif)
 
 *Figure 1.7: Gas and dust columns in the Eagle Nebula (M16), incubating newborn stars.*
 
 Dense dust hides forming stars from optical view. Infrared observations reveal these hidden regions.
 
-![Figure 1.8](omc1nic.gif)
+![Figure 1.8](https://github.com/ASTRAL-Institute-Swinburne/ASTRAL-2026/blob/main/wiki/omc1nic.gif)
 
 *Figure 1.8: Optical (left) and infrared (right) images of the Orion Nebula.*
 
 Star formation can dominate entire galaxies.
 
-![Figure 1.9](ngc2363.gif)
+![Figure 1.9](https://github.com/ASTRAL-Institute-Swinburne/ASTRAL-2026/blob/main/wiki/ngc2363.gif)
 
 *Figure 1.9: A massive star-forming region in galaxy NGC 2363.*
 
 Stars often form in massive clusters.
 
-![Figure 1.10](WFPC30DorMosaic.gif)
+![Figure 1.10](https://github.com/ASTRAL-Institute-Swinburne/ASTRAL-2026/blob/main/wiki/WFPC30DorMosaic.gif)
 
 *Figure 1.10: A young star cluster emerging from gas in 30 Doradus in the Large Magellanic Cloud.*
 
 ## 1.1.4 Timeline
 
-![Figure 1.11](timeline.gif)
+![Figure 1.11](https://github.com/ASTRAL-Institute-Swinburne/ASTRAL-2026/blob/main/wiki/timeline.gif)
 
 *Figure 1.11: Timeline of major events since the Big Bang.*
 
