@@ -8,5 +8,5 @@ Welcome to the ASTRAL 2026 program. ASTRAL is building a cohort of STEM student 
 
 # Key Links
 
-| [Gaia](https://github.com/ASTRAL-Institute-Swinburne/ASTRAL-2026/wiki/Gaia)  | Python Data Science (coming soon) | Stars (coming soon) |
+| [Gaia](https://github.com/ASTRAL-Institute-Swinburne/ASTRAL-2026/wiki/Gaia)  | [Python for Data Science](https://github.com/ASTRAL-Institute-Swinburne/ASTRAL-2026/wiki/Python-for-Data-Science) | Stars (coming soon) |
 |-------|-------|-----------------|
